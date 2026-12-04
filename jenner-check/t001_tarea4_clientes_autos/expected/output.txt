@@ -1,0 +1,139 @@
+                                                   The Jenner System                19:04 Friday, December 4, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.AUTOS             Observations          12
+                         Member Type          DATA                   Variables             8
+                         Engine               PARQUET                Indexes               0
+                         Created              12/04/2026 19:04:37    Deleted Observations  0
+                         Last Modified        12/04/2026 19:04:37    Compressed            NO
+                         Protection                                  Sorted                YES
+                         Data Set Type
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Filename           /tmp/work/r_6a1e3d8a24ff45f8af10f682bfca349d/work/fe908aa9-e75e-4244-ab93-38c36834927d/autos.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913018
+Access Permission  rw-r--r--
+File Size (bytes)  6747
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable         Type    Len
+
+                                           1    Car              Char      8
+                                           5    Fuel             Char      8
+                                           4    Km_Driven        Num       8
+                                           8    Owner            Char      8
+                                           6    Seller_Type      Char      8
+                                           3    Selling_Price    Num       8
+                                           7    Transmission     Char      8
+                                           2    Year             Num       8
+
+
+                                                    Sort Information
+
+                                             Sortedby                Car
+                                             Validated               YES
+                                             Character Set           ASCII
+
+                                                   The Jenner System                19:04 Friday, December 4, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.CLIENTES          Observations          12
+                         Member Type          DATA                   Variables             10
+                         Engine               PARQUET                Indexes               0
+                         Created              12/04/2026 19:04:37    Deleted Observations  0
+                         Last Modified        12/04/2026 19:04:37    Compressed            NO
+                         Protection                                  Sorted                YES
+                         Data Set Type
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_6a1e3d8a24ff45f8af10f682bfca349d/work/fe908aa9-e75e-4244-ab93-38c36834927d/clientes.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913020
+Access Permission  rw-r--r--
+File Size (bytes)  8080
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable           Type    Len
+
+                                           4    Age                Num       8
+                                          10    Car                Char      8
+                                           3    Ever_Married       Char      8
+                                           9    Family_Size        Num       8
+                                           2    Gender             Char      8
+                                           5    Graduated          Char      8
+                                           1    ID                 Num       8
+                                           6    Profession         Char      8
+                                           8    Spending_Score     Char      8
+                                           7    Work_Experience    Num       8
+
+
+                                                    Sort Information
+
+                                             Sortedby                Car
+                                             Validated               YES
+                                             Character Set           ASCII
+
+                                                   The Jenner System                19:04 Friday, December 4, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.VENTAS            Observations          12
+                          Member Type          DATA                   Variables             17
+                          Engine               PARQUET                Indexes               0
+                          Created              12/04/2026 19:04:37    Deleted Observations  0
+                          Last Modified        12/04/2026 19:04:37    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_6a1e3d8a24ff45f8af10f682bfca349d/work/fe908aa9-e75e-4244-ab93-38c36834927d/ventas.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913024
+Access Permission  rw-r--r--
+File Size (bytes)  13049
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable           Type    Len
+
+                                           4    Age                Num       8
+                                          10    Car                Char      8
+                                           3    Ever_Married       Char      8
+                                           9    Family_Size        Num       8
+                                          14    Fuel               Char      8
+                                           2    Gender             Char      8
+                                           5    Graduated          Char      8
+                                           1    ID                 Num       8
+                                          13    Km_Driven          Num       8
+                                          17    Owner              Char      8
+                                           6    Profession         Char      8
+                                          15    Seller_Type        Char      8
+                                          12    Selling_Price      Num       8
+                                           8    Spending_Score     Char      8
+                                          16    Transmission       Char      8
+                                           7    Work_Experience    Num       8
+                                          11    Year               Num       8
+
